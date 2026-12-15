@@ -27,6 +27,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Dinothawr</summary>
 		<summary lang="cs_CZ">Dinothawr</summary>
 		<summary lang="da_DK">Dinothawr</summary>
 		<summary lang="en_GB">Dinothawr</summary>
@@ -37,6 +38,7 @@
 		<summary lang="ru_RU">Dinothawr</summary>
 		<summary lang="sv_SE">Dinothawr</summary>
 		<summary lang="zh_CN">恐龙侠</summary>
+		<description lang="ca_ES">Dinothawr és un joc de trencaclosques d&apos;empènyer blocs sobre superfícies relliscoses.[CR][CR]La vostra missió és alliberar els amics del dinosaure protagonista de la seva presó de gel.</description>
 		<description lang="cs_CZ">Dinothawr je logická hra s posouváním bloků na kluzkých površích.[CR][CR]Vaším úkolem je osvobodit přátele dinosauřího hrdiny z jejich ledového vězení.</description>
 		<description lang="da_DK">Dinothawr er et blokskubbende puslespil på glatte overflader.[CR][CR]Det er din opgave at befri dinosaurheltens venner fra deres isfængsel.</description>
 		<description lang="de_DE">Dinothawr ist ein Blockschiebe-Puzzlespiel auf rutschigen Oberflächen. Die Aufgabe des Spielers ist es, die Freunde des Dinosaurierhelden aus ihrem Eisgefängnis zu befreien.</description>
